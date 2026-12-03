@@ -2,6 +2,12 @@ import math,re,hashlib,time,threading,logging
 from collections import Counter
 import httpx
 from . import config as c,db
+import os
+import tempfile
+
+ML_RUNTIME = os.getenv("ML_RUNTIME", "torch")
+MODEL_CACHE = os.path.join(tempfile.gettempdir(), "fastembed_cache")
+
 log=logging.getLogger(__name__)
 _lock=threading.RLock(); _model=None; _cross=None
 SYN={'developer':'engineer programmer software','llm':'large language model generative ai','rag':'retrieval augmented generation','nlp':'natural language processing','frontend':'front end ui interface','backend':'back end api server','ml':'machine learning','postgres':'postgresql sql database','remote':'work from home','intern':'internship trainee','analytics':'analysis data insights','devops':'deployment infrastructure cloud','js':'javascript','ai':'artificial intelligence'}
@@ -27,6 +33,15 @@ def embed(texts):
     global _model
     if c.EMBED_MODE=='local':
         with _lock:
+            if ML_RUNTIME == "onnx":
+                if _model is None:
+                    from fastembed import TextEmbedding
+                    _model = TextEmbedding(
+                        model_name=c.EMBED_MODEL,
+                        cache_dir=MODEL_CACHE,
+                        threads=1
+                    )
+                return [v.tolist() for v in _model.embed(texts, batch_size=16)]
             if _model is None:
                 from sentence_transformers import SentenceTransformer
                 _model=SentenceTransformer(c.EMBED_MODEL,device='cpu')
@@ -44,6 +59,7 @@ def vectors(query,jobs):
     # model-specific content-hash cache. Exact cosine over small candidate set.
     docs=[text(j) for j in jobs]; model=c.EMBED_MODE+':'+c.EMBED_MODEL
     if c.EMBED_MODE=='remote':model+=':'+c.EMBED_URL
+    if c.EMBED_MODE=='local' and ML_RUNTIME=='onnx':model+=':onnx'
     hashes=[hashlib.sha256(d.encode()).hexdigest() for d in docs]
     if c.DATABASE_URL and c.PGVECTOR:
         return pg_vectors(query,jobs,docs,model,hashes)
@@ -88,10 +104,21 @@ def search(jobs,query='',profile=None,location='',work='',kind='',min_salary=0,m
     if c.RERANK and method=='hybrid' and dense is not None and ranked:
         try:
             with _lock:
-                if _cross is None:
-                    from sentence_transformers import CrossEncoder
-                    _cross=CrossEncoder('cross-encoder/ms-marco-MiniLM-L6-v2',device='cpu')
-                top=ranked[:min(30,len(ranked))];sc=_cross.predict([(query,text(j)) for j in top]);
+                top=ranked[:min(30,len(ranked))]
+                if ML_RUNTIME == "onnx":
+                    if _cross is None:
+                        from fastembed.rerank.cross_encoder import TextCrossEncoder
+                        _cross = TextCrossEncoder(
+                            model_name="Xenova/ms-marco-MiniLM-L-6-v2",
+                            cache_dir=MODEL_CACHE,
+                            threads=1
+                        )
+                    sc = list(_cross.rerank(query, [text(j) for j in top]))
+                else:
+                    if _cross is None:
+                        from sentence_transformers import CrossEncoder
+                        _cross=CrossEncoder('cross-encoder/ms-marco-MiniLM-L6-v2',device='cpu')
+                    sc=_cross.predict([(query,text(j)) for j in top])
             for j,s in zip(top,sc):j['score']=round(.55*j['score']+.45/(1+math.exp(-max(-50,min(50,float(s))))),4)
             ranked=sorted(top,key=lambda j:(-j['score'],j['id']))+ranked[len(top):];reranked=True
         except Exception as e:log.warning('Reranker failed: %s',type(e).__name__);warning+=' Reranker unavailable.'

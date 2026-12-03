@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app/index.py": {
+      "maxDuration": 300,
+      "includeFiles": "{frontend/**,data/*.json}",
+      "excludeFiles": "{tests/**,docs/**,**/*.bak,.careermatch-backup/**}"
+    }
+  }
+}

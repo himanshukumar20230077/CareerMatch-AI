@@ -10,3 +10,6 @@ __pycache__
 **/*.bak
 **/*.pem
 **/*.key
+
+.venv-onnx/
+.vercel/
