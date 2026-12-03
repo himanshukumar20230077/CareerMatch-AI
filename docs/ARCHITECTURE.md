@@ -1,0 +1,25 @@
+# Architecture and interview guide
+
+Browser (vanilla JavaScript, CSS) → FastAPI JSON APIs → SQLite or PostgreSQL → retrieval & agent services. No frontend build step. `app/main.py` contains routes, `schemas.py` validation, `auth.py` password hashing/session access/rate limits, `db.py` persistence, `retrieval.py` ranking, `agent.py` LLM orchestration, `evaluation.py` offline metrics, `ingest.py` job import. `frontend/app.js` handles views and fetch; `frontend/style.css` contains theme and responsive layout. Extend independently by adding schemas, services, API routes, and UI view functions.
+
+## Retrieval
+Hard filters apply first. BM25 uses inverse document frequency, term frequency saturation, length normalization, and a small explicit synonym dictionary. Normalize BM25 by max in candidate set. Dense local mode uses pretrained sentence-transformers MiniLM normalized vectors; remote mode uses a compatible embeddings API. Cache per job ID/model/content hash. Exact cosine similarity in Python or pgvector SQL; hybrid weights lexical .45/dense .55, then .18 skill overlap and ±.04 feedback adjustment. Optional cross-encoder rescores top 30 and combines sigmoid scores with first-stage score. Score is a ranking signal, NOT probability of selection. Dense failure is labelled BM25, not misreported as semantic search. Demo records deliberately contain controlled descriptions.
+
+## Agent
+Model gets system instructions, up to ten recent messages and tool schemas. Tool calls are decoded and Pydantic-validated; calls are bounded to three iterations/four per turn. Tools search jobs, read preferences, explicitly update preferences (`Remember ...`), and compare IDs. The final generation is asked for JSON, separately parsed with Pydantic, and cited IDs must be retrieved. This is constrained output validation, not guaranteed factual grounding. Text can still hallucinate: full external LLM eval is pending. If model fails, local search fallback is clearly marked. Provider latency/rate limits are real. User preferences are persistent profile JSON; short-term chat is retrieved from database. Resume extraction is dictionary-based text extraction, not an LLM or OCR.
+
+## Evaluation
+12 hand-labelled queries and 40 synthetic jobs. Precision@5 = relevant results / 5; Recall@5 = relevant retrieved / known relevant; MRR@5 = reciprocal rank of first relevant result; NDCG@5 = discounted cumulative gain / ideal DCG. Fixed corpus prevents imported data changing metric denominators. The data and labels were authored together, so this is a smoke benchmark, not an independent generalization study. Compare modes only when configured and functional. LLM citation validity is tested with mock provider; no claim of external LLM quality, measured production scale or users.
+
+## Security and scaling limitations
+Opaque session cookies, SHA-256 token digest, scrypt password hashing, SameSite Strict, HTTPOnly, Secure flag in production, same-origin check, per-process rate limits, parameterized SQL, user-scoped saved/chat/profile rows, reserved administrator, content security policy, bounded file sizes, no PDF retention. This is a portfolio MVP, not security audited. Public deployment needs stronger shared rate limits, email verification/reset, bot controls, least-privilege DB role, observability, retention policy, encrypted backups, concurrency/load tests, stricter PDF resource isolation, prompt-injection red teaming and independent benchmark. The current index is loaded into memory; scale using indexed metadata filters, PostgreSQL full text/GIN and dimension-fixed pgvector HNSW, workers, queues, async clients and batching. Local cross-encoder uses RAM; avoid on small free instance. Docker recipe and CI are supplied, not run here. External hosted provider integration and browser tests require verification.
+
+## Likely interview questions
+- Why BM25 plus embeddings? Lexical retrieval preserves exact skill terms, dense retrieval captures meaning. Hybrid helps balance both, but must benchmark.
+- What is an AI agent? An LLM that selects defined tools, receives observations and can act again under limits. A chatbot alone need not call tools.
+- What is RAG? Retrieve external data and give it to a generation model; here job records form grounding context.
+- What is reranking? A second-stage model evaluates query-document pairs together, usually more costly than bi-encoder retrieval.
+- How is memory different from model training? Persistent preferences/history are stored and fetched, model weights stay unchanged.
+- How do you avoid invalid output? Pydantic schemas, known tool allowlist, bounded calls, ID check, fallback. These do not guarantee factual accuracy.
+- How would you scale? Avoid fetching every row, use DB indexes, queue ingestion, cache embeddings, use HNSW, keep model service separate, observe latency and error rates.
+- Why are metrics high on the demo? Small synthetic controlled corpus. Need independent, representative held-out data and human labels before claiming real quality.

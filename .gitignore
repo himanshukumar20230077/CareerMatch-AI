@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+*.db-*
+*.sqlite*
+.DS_Store
+*.bak
+.careermatch-backup/
+
+.env.*
+!.env.example
+*.pem
+*.key

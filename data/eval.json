@@ -1,0 +1,92 @@
+[
+  {
+    "query": "build a retrieval augmented language model assistant",
+    "relevant": [
+      "ai-1",
+      "ai-2",
+      "agent-1",
+      "agent-2"
+    ]
+  },
+  {
+    "query": "python rest API web services",
+    "relevant": [
+      "backend-1",
+      "backend-2",
+      "java-1",
+      "java-2"
+    ]
+  },
+  {
+    "query": "forecast sales using supervised learning",
+    "relevant": [
+      "ml-1",
+      "ml-2"
+    ]
+  },
+  {
+    "query": "semantic information retrieval ranking",
+    "relevant": [
+      "search-1",
+      "search-2",
+      "recommend-1",
+      "recommend-2"
+    ]
+  },
+  {
+    "query": "business intelligence dashboards SQL",
+    "relevant": [
+      "data-1",
+      "data-2"
+    ]
+  },
+  {
+    "query": "responsive web user interface React",
+    "relevant": [
+      "frontend-1",
+      "frontend-2"
+    ]
+  },
+  {
+    "query": "cloud infrastructure deployment containers",
+    "relevant": [
+      "devops-1",
+      "devops-2"
+    ]
+  },
+  {
+    "query": "text classification transformers natural language",
+    "relevant": [
+      "nlp-1",
+      "nlp-2"
+    ]
+  },
+  {
+    "query": "database indexes and transactions",
+    "relevant": [
+      "db-1",
+      "db-2"
+    ]
+  },
+  {
+    "query": "automate browser regression tests",
+    "relevant": [
+      "qa-1",
+      "qa-2"
+    ]
+  },
+  {
+    "query": "Android Kotlin mobile apps",
+    "relevant": [
+      "mobile-1",
+      "mobile-2"
+    ]
+  },
+  {
+    "query": "genomics sequencing analysis",
+    "relevant": [
+      "biotech-1",
+      "biotech-2"
+    ]
+  }
+]

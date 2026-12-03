@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: careermatch-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: DATABASE_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: SECURE_COOKIE
+        value: "true"
+      - key: EMBED_MODE
+        value: lexical
+      - key: PGVECTOR
+        value: "false"

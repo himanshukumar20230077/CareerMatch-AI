@@ -1,0 +1,798 @@
+[
+  {
+    "id": "ai-1",
+    "title": "AI Engineer Intern",
+    "company": "Northstar Labs (demo)",
+    "location": "Bengaluru",
+    "work": "Hybrid",
+    "kind": "Internship",
+    "salary": 25000,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "FastAPI",
+      "Embeddings"
+    ],
+    "description": "Build retrieval augmented assistants, tool calling agents and evaluate grounded outputs. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "ai-2",
+    "title": "AI Engineer Intern",
+    "company": "Cedar Systems (demo)",
+    "location": "Remote",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 30000,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "FastAPI",
+      "Embeddings"
+    ],
+    "description": "Build retrieval augmented assistants, tool calling agents and evaluate grounded outputs. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "backend-1",
+    "title": "Python Backend Intern",
+    "company": "Cedar Systems (demo)",
+    "location": "Gurugram",
+    "work": "On-site",
+    "kind": "Internship",
+    "salary": 35000,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "REST APIs"
+    ],
+    "description": "Develop APIs, databases, authentication and backend services. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "backend-2",
+    "title": "Python Backend Intern",
+    "company": "Blue Orbit (demo)",
+    "location": "Pune",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 40000,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "REST APIs"
+    ],
+    "description": "Develop APIs, databases, authentication and backend services. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "ml-1",
+    "title": "Machine Learning Intern",
+    "company": "Blue Orbit (demo)",
+    "location": "Remote",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 45000,
+    "skills": [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "TensorFlow"
+    ],
+    "description": "Train supervised models, forecast demand and evaluate classification. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "ml-2",
+    "title": "Machine Learning Intern",
+    "company": "Atlas Works (demo)",
+    "location": "Hyderabad",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 50000,
+    "skills": [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "TensorFlow"
+    ],
+    "description": "Train supervised models, forecast demand and evaluate classification. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "search-1",
+    "title": "Search Relevance Engineer",
+    "company": "Atlas Works (demo)",
+    "location": "Pune",
+    "work": "Hybrid",
+    "kind": "Full-time",
+    "salary": 110000,
+    "skills": [
+      "Python",
+      "Embeddings",
+      "PostgreSQL",
+      "Information Retrieval"
+    ],
+    "description": "Develop semantic retrieval, hybrid ranking and search evaluation. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "search-2",
+    "title": "Search Relevance Engineer",
+    "company": "Mosaic Tech (demo)",
+    "location": "Delhi",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 115000,
+    "skills": [
+      "Python",
+      "Embeddings",
+      "PostgreSQL",
+      "Information Retrieval"
+    ],
+    "description": "Develop semantic retrieval, hybrid ranking and search evaluation. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "data-1",
+    "title": "Data Analyst Intern",
+    "company": "Mosaic Tech (demo)",
+    "location": "Hyderabad",
+    "work": "On-site",
+    "kind": "Internship",
+    "salary": 65000,
+    "skills": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "Excel"
+    ],
+    "description": "Build dashboards, SQL queries, KPIs and analytics reports. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "data-2",
+    "title": "Data Analyst Intern",
+    "company": "Kite Studio (demo)",
+    "location": "Bengaluru",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 70000,
+    "skills": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "Excel"
+    ],
+    "description": "Build dashboards, SQL queries, KPIs and analytics reports. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "frontend-1",
+    "title": "Frontend Developer Intern",
+    "company": "Kite Studio (demo)",
+    "location": "Delhi",
+    "work": "On-site",
+    "kind": "Internship",
+    "salary": 25000,
+    "skills": [
+      "JavaScript",
+      "React",
+      "CSS",
+      "HTML"
+    ],
+    "description": "Build accessible responsive web interfaces and interactive components. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "frontend-2",
+    "title": "Frontend Developer Intern",
+    "company": "Riverline AI (demo)",
+    "location": "Gurugram",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 30000,
+    "skills": [
+      "JavaScript",
+      "React",
+      "CSS",
+      "HTML"
+    ],
+    "description": "Build accessible responsive web interfaces and interactive components. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "devops-1",
+    "title": "Cloud DevOps Engineer",
+    "company": "Riverline AI (demo)",
+    "location": "Bengaluru",
+    "work": "Hybrid",
+    "kind": "Full-time",
+    "salary": 65000,
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Kafka",
+      "Linux"
+    ],
+    "description": "Build deployment pipelines and cloud infrastructure observability. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "devops-2",
+    "title": "Cloud DevOps Engineer",
+    "company": "Juniper Digital (demo)",
+    "location": "Remote",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 70000,
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Kafka",
+      "Linux"
+    ],
+    "description": "Build deployment pipelines and cloud infrastructure observability. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "nlp-1",
+    "title": "NLP Research Intern",
+    "company": "Juniper Digital (demo)",
+    "location": "Gurugram",
+    "work": "On-site",
+    "kind": "Internship",
+    "salary": 45000,
+    "skills": [
+      "Python",
+      "Transformers",
+      "PyTorch",
+      "NLP"
+    ],
+    "description": "Experiment with text classification, language models and embeddings. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "nlp-2",
+    "title": "NLP Research Intern",
+    "company": "Northstar Labs (demo)",
+    "location": "Pune",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 50000,
+    "skills": [
+      "Python",
+      "Transformers",
+      "PyTorch",
+      "NLP"
+    ],
+    "description": "Experiment with text classification, language models and embeddings. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "agent-1",
+    "title": "Agentic AI Developer",
+    "company": "Northstar Labs (demo)",
+    "location": "Remote",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 95000,
+    "skills": [
+      "Python",
+      "LLM",
+      "Tool Calling",
+      "RAG",
+      "PostgreSQL"
+    ],
+    "description": "Build multi-step career assistants with persistent memory, tool execution and structured responses. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "agent-2",
+    "title": "Agentic AI Developer",
+    "company": "Cedar Systems (demo)",
+    "location": "Hyderabad",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 100000,
+    "skills": [
+      "Python",
+      "LLM",
+      "Tool Calling",
+      "RAG",
+      "PostgreSQL"
+    ],
+    "description": "Build multi-step career assistants with persistent memory, tool execution and structured responses. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "db-1",
+    "title": "Database Engineer",
+    "company": "Cedar Systems (demo)",
+    "location": "Pune",
+    "work": "Hybrid",
+    "kind": "Full-time",
+    "salary": 110000,
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "Indexing",
+      "Python"
+    ],
+    "description": "Optimize queries, design schemas, indexes and transactions. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "db-2",
+    "title": "Database Engineer",
+    "company": "Blue Orbit (demo)",
+    "location": "Delhi",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 115000,
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "Indexing",
+      "Python"
+    ],
+    "description": "Optimize queries, design schemas, indexes and transactions. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "security-1",
+    "title": "Security Engineering Intern",
+    "company": "Blue Orbit (demo)",
+    "location": "Hyderabad",
+    "work": "On-site",
+    "kind": "Internship",
+    "salary": 25000,
+    "skills": [
+      "Python",
+      "Linux",
+      "Networking",
+      "Security"
+    ],
+    "description": "Test authorization, secure infrastructure and detect security vulnerabilities. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "security-2",
+    "title": "Security Engineering Intern",
+    "company": "Atlas Works (demo)",
+    "location": "Bengaluru",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 30000,
+    "skills": [
+      "Python",
+      "Linux",
+      "Networking",
+      "Security"
+    ],
+    "description": "Test authorization, secure infrastructure and detect security vulnerabilities. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "mobile-1",
+    "title": "Mobile App Developer",
+    "company": "Atlas Works (demo)",
+    "location": "Delhi",
+    "work": "On-site",
+    "kind": "Full-time",
+    "salary": 140000,
+    "skills": [
+      "Kotlin",
+      "Android",
+      "REST APIs"
+    ],
+    "description": "Build Android mobile interfaces, networking and offline storage. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "mobile-2",
+    "title": "Mobile App Developer",
+    "company": "Mosaic Tech (demo)",
+    "location": "Gurugram",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 145000,
+    "skills": [
+      "Kotlin",
+      "Android",
+      "REST APIs"
+    ],
+    "description": "Build Android mobile interfaces, networking and offline storage. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "biotech-1",
+    "title": "Bioinformatics Intern",
+    "company": "Mosaic Tech (demo)",
+    "location": "Bengaluru",
+    "work": "Hybrid",
+    "kind": "Internship",
+    "salary": 45000,
+    "skills": [
+      "Python",
+      "R",
+      "Genomics",
+      "Statistics"
+    ],
+    "description": "Analyze sequencing datasets and biological data using statistical models. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "biotech-2",
+    "title": "Bioinformatics Intern",
+    "company": "Kite Studio (demo)",
+    "location": "Remote",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 50000,
+    "skills": [
+      "Python",
+      "R",
+      "Genomics",
+      "Statistics"
+    ],
+    "description": "Analyze sequencing datasets and biological data using statistical models. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "product-1",
+    "title": "Product Management Intern",
+    "company": "Kite Studio (demo)",
+    "location": "Gurugram",
+    "work": "On-site",
+    "kind": "Internship",
+    "salary": 55000,
+    "skills": [
+      "Analytics",
+      "Communication",
+      "Research"
+    ],
+    "description": "Study user needs, product metrics and feature prioritization. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "product-2",
+    "title": "Product Management Intern",
+    "company": "Riverline AI (demo)",
+    "location": "Pune",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 60000,
+    "skills": [
+      "Analytics",
+      "Communication",
+      "Research"
+    ],
+    "description": "Study user needs, product metrics and feature prioritization. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "design-1",
+    "title": "UI UX Designer",
+    "company": "Riverline AI (demo)",
+    "location": "Remote",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 95000,
+    "skills": [
+      "Figma",
+      "Design",
+      "Prototyping"
+    ],
+    "description": "Design accessible visual interfaces and user research workflows. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "design-2",
+    "title": "UI UX Designer",
+    "company": "Juniper Digital (demo)",
+    "location": "Hyderabad",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 100000,
+    "skills": [
+      "Figma",
+      "Design",
+      "Prototyping"
+    ],
+    "description": "Design accessible visual interfaces and user research workflows. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "sales-1",
+    "title": "Sales Development Associate",
+    "company": "Juniper Digital (demo)",
+    "location": "Pune",
+    "work": "Hybrid",
+    "kind": "Full-time",
+    "salary": 110000,
+    "skills": [
+      "Communication",
+      "CRM",
+      "Sales"
+    ],
+    "description": "Identify leads, manage customer relationships and sales outreach. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "sales-2",
+    "title": "Sales Development Associate",
+    "company": "Northstar Labs (demo)",
+    "location": "Delhi",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 115000,
+    "skills": [
+      "Communication",
+      "CRM",
+      "Sales"
+    ],
+    "description": "Identify leads, manage customer relationships and sales outreach. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "recommend-1",
+    "title": "Recommendation Systems Engineer",
+    "company": "Northstar Labs (demo)",
+    "location": "Hyderabad",
+    "work": "On-site",
+    "kind": "Full-time",
+    "salary": 125000,
+    "skills": [
+      "Python",
+      "Embeddings",
+      "SQL",
+      "Ranking"
+    ],
+    "description": "Personalized candidate generation, ranking, feedback and offline metrics. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "recommend-2",
+    "title": "Recommendation Systems Engineer",
+    "company": "Cedar Systems (demo)",
+    "location": "Bengaluru",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 130000,
+    "skills": [
+      "Python",
+      "Embeddings",
+      "SQL",
+      "Ranking"
+    ],
+    "description": "Personalized candidate generation, ranking, feedback and offline metrics. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "qa-1",
+    "title": "QA Automation Intern",
+    "company": "Cedar Systems (demo)",
+    "location": "Delhi",
+    "work": "On-site",
+    "kind": "Internship",
+    "salary": 45000,
+    "skills": [
+      "Python",
+      "Pytest",
+      "Playwright",
+      "REST APIs"
+    ],
+    "description": "Automate integration and browser testing, report reproducible bugs. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "qa-2",
+    "title": "QA Automation Intern",
+    "company": "Blue Orbit (demo)",
+    "location": "Gurugram",
+    "work": "Remote",
+    "kind": "Internship",
+    "salary": 50000,
+    "skills": [
+      "Python",
+      "Pytest",
+      "Playwright",
+      "REST APIs"
+    ],
+    "description": "Automate integration and browser testing, report reproducible bugs. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "java-1",
+    "title": "Java Backend Engineer",
+    "company": "Blue Orbit (demo)",
+    "location": "Bengaluru",
+    "work": "Hybrid",
+    "kind": "Full-time",
+    "salary": 65000,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "MongoDB"
+    ],
+    "description": "Build distributed microservices, message queues and data pipelines. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "java-2",
+    "title": "Java Backend Engineer",
+    "company": "Atlas Works (demo)",
+    "location": "Remote",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 70000,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "MongoDB"
+    ],
+    "description": "Build distributed microservices, message queues and data pipelines. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "support-1",
+    "title": "Technical Support Associate",
+    "company": "Atlas Works (demo)",
+    "location": "Gurugram",
+    "work": "On-site",
+    "kind": "Full-time",
+    "salary": 80000,
+    "skills": [
+      "Linux",
+      "Networking",
+      "Communication"
+    ],
+    "description": "Troubleshoot user requests and document technical incidents. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  },
+  {
+    "id": "support-2",
+    "title": "Technical Support Associate",
+    "company": "Mosaic Tech (demo)",
+    "location": "Pune",
+    "work": "Remote",
+    "kind": "Full-time",
+    "salary": 85000,
+    "skills": [
+      "Linux",
+      "Networking",
+      "Communication"
+    ],
+    "description": "Troubleshoot user requests and document technical incidents. Sample record for product demonstration; not a real vacancy.",
+    "source": "Synthetic demo dataset",
+    "url": "",
+    "posted": "",
+    "demo": true
+  }
+]
